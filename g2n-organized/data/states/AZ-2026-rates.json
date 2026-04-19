@@ -1,0 +1,25 @@
+{
+  "state": "AZ",
+  "stateName": "Arizona",
+  "year": 2026,
+  "hasIncomeTax": true,
+  "taxType": "flat_elected",
+  
+  "defaultRate": 0.02,
+  "allowedRates": [0.008, 0.016, 0.02, 0.027, 0.033, 0.04, 0.05],
+  
+  "sui": {
+    "rate": 0.02,
+    "wageBase": 8000,
+    "description": "State Unemployment Insurance - Employer paid"
+  },
+  
+  "notes": [
+    "Arizona allows employees to elect withholding percentage",
+    "Common elections: 0.8%, 1.6%, 2.0% (default), 2.7%, 3.3%, 4.0%, 5.0%",
+    "Employees select rate on Form A-4",
+    "No standard deduction or allowances - simple percentage election",
+    "SUI wage base: $8,000",
+    "Form: A-4 (Employee's Arizona Withholding Election)"
+  ]
+}

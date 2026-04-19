@@ -1,0 +1,27 @@
+{
+  "state": "IN",
+  "stateName": "Indiana",
+  "year": 2026,
+  "hasIncomeTax": true,
+  "taxType": "flat",
+  "flatRate": 0.0295,
+  "personalExemptionAmount": 1000,
+  "additionalExemptionAmount": 1500,
+  "adoptedExemptionAmount": 3000,
+  "sui": {
+    "rate": 0.025,
+    "wageBase": 9500
+  },
+  "countyTax": {
+    "description": "County income tax varies by county of residence",
+    "rateRange": { "min": 0.0000, "max": 0.0375 }
+  },
+  "notes": [
+    "Flat rate: 2.95%",
+    "Personal exemption: $1,000 each",
+    "Additional exemption: $1,500 each",
+    "Adopted child exemption: $3,000 each",
+    "County tax: varies by county (0.00% - 3.75%)",
+    "Form: WH-4 (Employee's Withholding Exemption & County Status Certificate)"
+  ]
+}

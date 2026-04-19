@@ -1,0 +1,10 @@
+{
+  "state": "AK",
+  "stateName": "Alaska",
+  "year": 2026,
+  "hasIncomeTax": false,
+  "taxType": "none",
+  "flatRate": 0,
+  "sui": {"rate": 0.027, "wageBase": 49700},
+  "notes": ["Alaska has no state income tax", "SUI only (employer paid)"]
+}

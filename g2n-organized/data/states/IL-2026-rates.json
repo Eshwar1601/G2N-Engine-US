@@ -1,0 +1,31 @@
+{
+  "state": "IL",
+  "stateName": "Illinois",
+  "year": 2026,
+  "hasIncomeTax": true,
+  "taxType": "flat",
+  
+  "flatRate": 0.0495,
+  "basicAllowanceAmount": 2925,
+  "additionalAllowanceAmount": 1000,
+  
+  "sui": {
+    "rate": 0.0365,
+    "wageBase": 14250,
+    "description": "State Unemployment Insurance - Employer paid",
+    "rateRange": {
+      "min": 0.006,
+      "max": 0.082
+    }
+  },
+  
+  "notes": [
+    "Illinois uses flat rate of 4.95% on all income",
+    "Basic allowance: $2,925 per person",
+    "Additional allowance: $1,000 per qualifying dependent",
+    "No standard deduction - uses allowance system",
+    "SUI wage base: $14,250",
+    "SUI rate varies by employer experience (0.6% - 8.2%)",
+    "Form: IL-W-4 (Employee's Illinois Withholding Allowance Certificate)"
+  ]
+}

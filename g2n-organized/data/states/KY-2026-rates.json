@@ -1,0 +1,11 @@
+{
+  "state": "KY",
+  "stateName": "Kentucky",
+  "year": 2026,
+  "hasIncomeTax": true,
+  "taxType": "flat",
+  "flatRate": 0.04,
+  "standardDeduction": 3160,
+  "sui": {"rate": 0.027, "wageBase": 11400},
+  "notes": ["Flat 4.0%", "Standard deduction: $3,160", "Form: K-4"]
+}

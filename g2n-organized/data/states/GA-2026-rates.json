@@ -1,0 +1,37 @@
+{
+  "state": "GA",
+  "stateName": "Georgia",
+  "year": 2026,
+  "hasIncomeTax": true,
+  "taxType": "flat",
+  
+  "flatRate": 0.0519,
+  "dependentAllowance": 4000,
+  
+  "standardDeduction": {
+    "S": 12000,
+    "MFS": 12000,
+    "HOH": 12000,
+    "MFJ1": 24000
+  },
+  
+  "sui": {
+    "rate": 0.027,
+    "wageBase": 9500,
+    "description": "State Unemployment Insurance - Employer paid"
+  },
+  
+  "administrativeAssessment": {
+    "rate": 0.0006,
+    "description": "Administrative Assessment - 0.06% employer paid"
+  },
+  
+  "notes": [
+    "Georgia uses flat rate of 5.19% on all taxable income",
+    "Dependent allowance: $4,000 per dependent",
+    "Additional allowances (G-4 Line 5): $4,000 each",
+    "SUI wage base: $9,500",
+    "Administrative Assessment: 0.06% on same wage base as SUI",
+    "Form: G-4 (Employee's Withholding Allowance Certificate)"
+  ]
+}
